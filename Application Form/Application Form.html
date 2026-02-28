@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ADMISSION FORM</title>
+        <link rel="stylesheet" href="Application Form.css">
+        <!--<a href="student registration form.html">Open Registration Form</a>-->
+    </head>
+    <body style="border: 5px double black;">
+        <table align="center">
+            <tr>
+                <td>
+                    <h1>COLLEGE ADMISSION FORM</h1>
+                    <p>enter your admission information below</p>
+                </td>
+                <td align="center" width="150" height="150">
+                    <div class="image-box">
+                        <img src="C:\Users\Sannamuri aith babu\OneDrive\Desktop\VS code app\Ajit.jpg">
+                    </div>
+                </td>
+            </tr>
+        </table>
+
+        <div class="container">
+            <label>FULL NAME</label>
+            <div class="form">
+                <label for="name">first name</label>
+                <input type="name" id="first name" required></input>
+                <label for="name">middle name</label>
+                <input type="name" id=middle name" required></input>
+                <label for="name">last name</label>
+                <input type="name" id="last name" required></input>
+            </div>
+
+            <div class="form">
+                <label for="dob">DATE OF BIRTH</label>
+                <input type="DATE" id="dob" required>
+            </div>
+
+            <table align="left">
+                <tr>
+                    <td>
+                        <label>GENDER</label>
+                        <div class="form">
+                            <label><input type="radio" name="GENDER" value="MALE">MALE</label>
+                            <label><input type="radio" name="GENDER" value="FEMALE">FEMALE</label>
+                            <label><input type="radio" name="GENDER" value="OTHERS">OTHERS</label>
+                        </div>
+                        <div class="form">
+                            <label for="phone number">PHONE NUMBER</label>
+                            <input type="tel" id="phonenumber" required>
+                        </div>
+                    </td>
+
+                    <td>
+                        <div class="form">
+                            <label for="place">PLACE</label>
+                            <select id="country" name="country">
+                                <option value="">select a country</option>
+                                <option value="india">india</option>
+                                <option value="USA">USA</option>
+                                <option value="CHINA">CHINA</option>
+                                <option value="EUROPE">EUROPE</option>
+                            </select>
+                        </div>
+                        <div class="form">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="Email Address" required></input>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+
+            <div class="form">
+                <label for="Address1">ADDRESS 1 :</label>
+                <input type="text" id="Address1" rows="2" required></textarea>
+            </div>
+
+            <div class="form">
+                <label for="Address2">ADDRESS 2 :</label>
+                <input type="text" id="Address2" rows="2" required></textarea>
+            </div>
+            
+            <table align="left">
+                <tr>
+                    <td>
+                        <div class="form">
+                            <label for="name">first name</label>
+                            <input type="name" id="first name" required></input>
+                            <label for="name">last name</label>
+                            <input type="name" id="last name" required></input>
+                        </div>
+                        <div class="form">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="Email Address" required></input>
+                        </div> 
+                    </td>
+                    <td>
+                        <div class="form">
+                            <ladel for="relationship">relationship</ladel>
+                            <input type="name" id="name" required>
+                        </div>
+                        <div class="form">
+                            <label for="phone number">PHONE NUMBER</label>
+                            <input type="tel" id="phonenumber" required>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+
+            <div class="form">
+                <h4>Do You Speak Any Languages Other Than English?</h4>
+                <label><input type="radio" name="Language" value="yes">YES</label>
+                <label><input type="radio" name="Language" value="no">NO</label>
+            </div>
+
+            <!--<div class="wrapper">
+                <button class="button" id="demo">submit</button>
+            </div>-->
+
+            <!--<script>
+                document.getElementById("demo").onclick = function () {
+                this.innerHTML = "Successfully submitted";
+                // Redirect to another HTML page (use relative path)
+            </script>-->
+
+            <div class="wrapper">
+                <button class="button" id="demo" onclick='document.getElementById("demo").innerHTML = "successfully submitted"'>
+                    <a href="student registration form.html">submit </a>
+                </button>
+            </div>
+
+        </div>
+    </body>
+</html>
